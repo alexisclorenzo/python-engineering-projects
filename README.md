@@ -7,10 +7,10 @@ I am an engineering student at Northeastern University with interests in softwar
 
 | Project | Description |
 |---|---|
-| Bridge Engineering Game | Structural capacity simulation and engineering decision-making. |
-| CLUE Engineering Game | Interactive engineering problem-solving game. |
-| Diabetes Data Analysis | Data processing and statistical analysis using Python. |
-| Compliment Generator | Interactive text generation program. |
+| [Bridge Engineering Game](bridge_game.py) | Bridge loading and engineering decision-making game. |
+| [CLUE Engineering Game](clue_game.py) | Interactive engineering failure investigation game. |
+| [Diabetes Data Analysis](diabetes_analysis.py) | Patient data processing and statistical calculations. |
+| [Compliment Generator](compliment_generator.py) | Randomized text generation using conditional logic. |
 
 ## Technical Skills
 - Python Programming
